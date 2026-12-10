@@ -310,7 +310,7 @@ const committeeMembers = [
         {
         name: "Sawrose Xettri ",
         role: "Honorary Member",
-        image: "assets/HonoraryMember/Sawrosechettri.jpeg",
+        image: "assets/HonoraryMember/SawroseChettri.jpeg",
       
         sector: "honorary"
     },
