@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/about</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/about</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/committee</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/committee</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/contact</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/contact</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/event-details</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/event-details</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/events</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/events</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/gallery</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/gallery</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/membership</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/membership</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/update-details</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/update-details</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://neymarjrfansofnepal.org.np/updates</loc>
+    <loc>https://www.neymarjrfansofnepal.org.np/updates</loc>
     <priority>0.8</priority>
   </url>
 </urlset>
